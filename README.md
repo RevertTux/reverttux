@@ -1,12 +1,14 @@
-[![Build Status](https://travis-ci.org/SuperTux/supertux.svg?branch=master)](https://travis-ci.org/SuperTux/supertux)
-[![AppVeyor Build Satus](https://ci.appveyor.com/api/projects/status/github/SuperTux/supertux?svg=true&branch=master)](https://ci.appveyor.com/project/maths22/supertux-9ml4d/branch/master)
-[![Coverity Scan Build Status](https://scan.coverity.com/projects/4025/badge.svg)](https://scan.coverity.com/projects/4025)
-SuperTux - <http://supertuxproject.org/>
-===========================================
-Last update: February 26, 2010
+RevertTux
+=========
 
-Description
------------
+RevertTux Description
+---------------------
+
+RevertTux is a fork of SuperTux v0.4.0 that adds more content to
+the game. SuperTux v0.4.0 is an older version of SuperTux.
+
+SuperTux Description
+--------------------
 
 SuperTux is a jump'n'run game with strong inspiration from the
 Super Mario Bros. games for the various Nintendo platforms.
@@ -35,7 +37,7 @@ save his beloved Penny, he begins his journey.
 
 Documentation
 -------------
-Important documentation for SuperTux is contained in multiple files.
+Important documentation for RevertTux is contained in multiple files.
 Please see them:
 
 `INSTALL.md`
@@ -45,19 +47,19 @@ Please see them:
 : This file
 
 `NEWS.md`
-: Changes since the previous versions of SuperTux.
+: Changes since the previous versions of RevertTux.
 
 `LICENSE.txt`
-: The GNU General Public License, under whose terms SuperTux is
+: The GNU General Public License, under whose terms RevertTux is
 licensed. (Most of the data subdirectory is also licensed under
 CC-by-SA)
 
 `docs/levelguidelines.txt`
 : Very useful information for those that want to design levels for
-SuperTux.
+RevertTux.
 
 `data/credits.txt`
-: Credits for people that contributed to the creation of SuperTux. (You
+: Credits for people that contributed to the creation of RevertTux. (You
 can view these in the game menu as well.)
 
 `data/README`
@@ -67,7 +69,7 @@ can view these in the game menu as well.)
 Running the game
 ----------------
 
-SuperTux makes use of proc to see where it is. In other words, it does
+RevertTux makes use of proc to see where it is. In other words, it does
 not have any need to be installed and can be run from anywhere. This
 makes it possible to click in the executable in your filemanager (i.e.
 Konqueror or Nautilus) as opposed to many other Linux games.
@@ -102,28 +104,6 @@ arrow keys or the mouse.
 
 In the worldmap, the arrow keys are used to navigate and Enter to
 enter the current level.
-
-
-Development status
-------------------
-
-With the release of SuperTux Milestone 2 (December 2015), we hope to
-provide a fairly stable release. Development of the game will continue
-(of course), now working towards a Milestone 3 release.
-
-The Forest World (you can check it out:
-Start Game > Contrib Levels > Forest World) is notably unstable, which
-is why it resides only in the contrib levels menu. We (SuperTux Team)
-intend to continue with the development of the Forest World, but
-decided that in order to allow more access to the most recent version
-(in repositories etc.) we would have to release Milestone 2 without the 
-Forest World included in the Story Mode.
-
-Don't forget that you can get involved with the development at
-<https://github.com/supertux/supertux>,
-or get updated about the recent changes on Twitter 
-[@supertux_team](https://twitter.com/supertux_team)
-
 
 The End
 -------
